@@ -1,0 +1,18 @@
+## Interface: 20506, 11509, 16001
+## Title: WideQuestLogPlus
+## Version: v1.2.1-Rev5
+## Author: StormtrooperTK421
+## Notes: A wider Blizzard-style quest log with quest level and ID
+## IconTexture: 133740
+## X-Curse-Project-ID: 900131
+## SavedVariables: WideQuestLogPlusDB
+## OptionalDeps: Questie, ElvUI, AI_VoiceOver
+
+Compat.lua
+Layout.lua
+Common.lua
+Options.lua
+
+Classic.lua
+ForeverDetails.lua
+Forever.lua
